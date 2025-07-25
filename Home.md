@@ -1,1 +1,1 @@
-# Welcome to My Wiki
+# Empty Wiki
